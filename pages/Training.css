@@ -1,0 +1,189 @@
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    color: #f4faf3;
+    font-size: 20px;
+    transition: color 0.3s ease;
+}
+#head{
+    color: white;
+    /* border: 2px solid green; */
+    border-radius: 5px 5px 5px 5px;
+     
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px; 
+    height: 30px;
+}
+nav .navbar-nav {
+    width: 80%;
+    display: flex;
+    justify-content: space-around;
+    /* margin-left: 80px; */
+}
+
+nav .navbar-nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: 700;
+    font-size: smaller;
+}
+
+.dropdown {
+    position: static;
+    display: inline-block;
+    width: fit-content;
+    
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f6f5f8f8;
+    
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    /* padding: 12px 20px; */
+    z-index: 2;
+    text-align: left;
+     min-width: 300px;
+    max-width: 400px; 
+}
+
+.dropdown-content ol {
+    padding: 10px;
+    font-weight: bold;
+    /* font-size: larger; */
+    
+}
+.dropdown-content ol li {
+    list-style: none;
+    font-size: .8rem;
+    margin: 10px;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+    width: fit-content;
+}
+/* Main Contain Start */
+.heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font: 40px  "Open Sans";
+  font-weight: normal;
+  /* color: #ff4b00; */
+  text-align: center;
+  white-space: nowrap; /* text ek hi line me rhe */
+}
+.heading::before,
+.heading::after {
+  content: "";
+  display: inline-block;
+  width: 25%;              /* fixed width for line */
+  height: 8px;             /* dono line ki total height */
+  margin: 0 15px;
+  background:
+    linear-gradient(#ccc, #ccc) top,
+    linear-gradient(#ccc, #ccc) bottom;
+  background-repeat: no-repeat;
+  background-size: 100% 1px; /* thickness */
+  flex-shrink: 0;           /* line text ko compress na kare */
+}
+.theory{
+    color: #4A4E57; 
+    font-size: large; 
+    margin-left: 70px; 
+    margin-right: 70px; 
+    display: inline-block;
+}
+.heading2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font: 40px  "Open Sans";
+  font-weight: normal;
+  /* color: #ff4b00; */
+  text-align: center;
+  white-space: nowrap; /* text ek hi line me rhe */
+}
+.heading2::before,
+.heading2::after {
+  content: "";
+  display: inline-block;
+  width: 20%;              /* fixed width for line */
+  height: 8px;             /* dono line ki total height */
+  margin: 0 15px;
+  background:
+    linear-gradient(#ccc, #ccc) top,
+    linear-gradient(#ccc, #ccc) bottom;
+  background-repeat: no-repeat;
+  background-size: 100% 1px; /* thickness */
+  flex-shrink: 0;           /* line text ko compress na kare */
+}
+.Photo{
+    height: auto;
+    width: 28%;
+    border: 6px solid #e2e2e2;
+    margin-left: 60px;
+    margin-top: 40px;
+    display: block;
+}
+.text{
+    margin-left: 60px;
+    /* margin-top: 40px; */
+    font: 28px "Open Sans";
+}
+.placement{
+    font: 22px "Open Sans";
+    margin-left: 60px;
+    transition: all 0.3s;
+}
+.placement:hover{
+    color: lightgreen;
+    border-radius: 2px 2px 2px 2px;
+}
+.fields{
+    margin-left: 60px;
+    font-size: large;
+    color: #4a4e57;
+}
+/* Main Contain End */
+/* Footer Start */
+#icons{
+    color: #919191; 
+    border: 2px solid rgb(23, 218, 111); 
+    border-radius: 50%; 
+    /* width: 35px;  */
+    /* height: 20px;  */
+    background-color: rgb(23, 218, 111); 
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 25px; 
+    height: 25px;
+    margin-right: 8px;
+    margin-top: 10px;
+}
+.link{
+    color: white;
+    margin: 30px 0 0 30px ;
+    font-size: large;
+    font-weight: bold;
+    transition: 0.0s ;
+    padding: 5px 10px;  
+    display: inline-block; 
+}
+.link:hover{
+    background-color: white;
+    /* border: 2px solid white; */
+    color: #313131;
+    border-radius: 5px 5px 5px 5px;
+   
+}
+/* Footer End */

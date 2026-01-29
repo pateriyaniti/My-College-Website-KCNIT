@@ -1,0 +1,324 @@
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    color: #f4faf3;
+    font-size: 20px;
+    transition: color 0.3s ease;
+}
+#head{
+    color: white;
+    /* border: 2px solid green; */
+    border-radius: 5px 5px 5px 5px;
+     
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px; 
+    height: 30px;
+}
+nav .navbar-nav {
+    width: 80%;
+    display: flex;
+    justify-content: space-around;
+    /* margin-left: 80px; */
+}
+
+nav .navbar-nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: 700;
+    font-size: smaller;
+}
+
+.dropdown {
+    position: static;
+    display: inline-block;
+    width: fit-content;
+    
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f6f5f8f8;
+    
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    /* padding: 12px 20px; */
+    z-index: 2;
+    text-align: left;
+     min-width: 300px;
+    max-width: 400px; 
+}
+#clb .dropdown-content{
+  position: absolute;
+  right: 20px;
+}
+.dropdown-content ol {
+    padding: 10px;
+    font-weight: bold;
+    /* font-size: larger; */
+    
+}
+.dropdown-content ol li {
+    list-style: none;
+    font-size: .8rem;
+    margin: 10px;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+    width: fit-content;
+}
+/* header End */
+/* Second Header Start */
+.header-title{
+    color: white; 
+    margin: 0; 
+    font-size: xxx-large; 
+    text-align: center;
+    white-space: nowrap;  /* prevents line breaking */
+  transform: translateX(-100%);  /* Start outside screen */
+  animation: slide-in 2.5s ease-out forwards;
+}
+@keyframes slide-in {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+/* Second Header End */
+
+/* Slider Start */
+.carousel-item {
+  height: 600px;            
+}
+.carousel-item img,
+.carousel-item video {
+  object-fit: cover;         
+  width: 100%;
+  height: 100%;
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(82, 80, 80, 0.418);
+  padding: 15px;
+  border-radius: 0px 0px 0px 0px;
+  background-size: 50%, 50%;
+}
+
+.carousel-control-prev-icon:hover,
+.carousel-control-next-icon:hover {
+  background-color: #313131;
+  transition: background-color 0.3s ease;
+}
+/* Slider End */
+/* Theory Start */
+.heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  font-weight: normal;
+  color: #ff4b00;
+  text-align: center;
+  white-space: nowrap; /* text ek hi line me rhe */
+}
+.heading::before,
+.heading::after {
+  content: "";
+  display: inline-block;
+  width: 40%;              /* fixed width for line */
+  height: 8px;             /* dono line ki total height */
+  margin: 0 15px;
+  background:
+    linear-gradient(#ccc, #ccc) top,
+    linear-gradient(#ccc, #ccc) bottom;
+  background-repeat: no-repeat;
+  background-size: 100% 1px; /* thickness */
+  flex-shrink: 0;           /* line text ko compress na kare */
+}
+.sub-heading{
+    /* font-weight: normal; */
+    font-size: 21px;
+    text-align: justify;
+    font-weight: normal;
+}
+.heading1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  font-weight: normal;
+  color: #ff4b00;
+  text-align: center;
+  white-space: nowrap; /* text ek hi line me rhe */
+}
+.heading1::before,
+.heading1::after {
+  content: "";
+  display: inline-block;
+  width: 28%;              /* fixed width for line */
+  height: 8px;             /* dono line ki total height */
+  margin: 0 15px;
+  background:
+    linear-gradient(#ccc, #ccc) top,
+    linear-gradient(#ccc, #ccc) bottom;
+  background-repeat: no-repeat;
+  background-size: 100% 1px; /* thickness */
+  flex-shrink: 0;           /* line text ko compress na kare */
+}
+.picture{
+    width: 8rem;
+    /* border: 2px solid rgb(175, 172, 172); */
+    box-shadow: 0 0 5px rgb(175, 172, 172);
+    /* align-items: center; */
+    margin: 0 auto;
+}
+.head{
+   display: inline-block;
+   /* justify-content: center; */
+   text-align: center;
+   color: maroon;
+   margin-top: 10px;
+   font: 17px "Zilla Slab";
+   /* font-style: ; */
+}
+.head:hover{
+    color: white;
+}
+.year{
+    border: 1px solid black;
+    /* margin: 0 15px; */
+    padding: 0 7px;
+    height: 250px;
+    text-align: center;
+    width: 102%;
+}
+.heading2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  font-weight: normal;
+  color: #ff4b00;
+  text-align: center;
+  white-space: nowrap; /* text ek hi line me rhe */
+}
+.heading2::before,
+.heading2::after {
+  content: "";
+  display: inline-block;
+  width: 38%;              /* fixed width for line */
+  height: 8px;             /* dono line ki total height */
+  margin: 0 15px;
+  background:
+    linear-gradient(#ccc, #ccc) top,
+    linear-gradient(#ccc, #ccc) bottom;
+  background-repeat: no-repeat;
+  background-size: 100% 1px; /* thickness */
+  flex-shrink: 0;           /* line text ko compress na kare */
+}
+
+/* Theory End */
+/* Admision Start */
+.form-control,
+.form-select {
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+  height: 50px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  box-shadow: 0 0 0 3px rgba(255, 75, 0, 0.3);
+  outline: none;
+}
+
+textarea.form-controler {
+  resize: none;
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+}
+
+.btn-success {
+  background-color: #28a745;
+  font-size: 18px;
+  padding: 12px 30px;
+  border-radius: 6px;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-success:hover {
+  background-color: #218838;
+}
+/* Admision End */
+/* Partners Start*/
+.heading3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  font-weight: normal;
+  color: #ff4b00;
+  text-align: center;
+  white-space: nowrap; /* text ek hi line me rhe */
+}
+.heading3::before,
+.heading3::after {
+  content: "";
+  display: inline-block;
+  width: 35%;              /* fixed width for line */
+  height: 8px;             /* dono line ki total height */
+  margin: 0 15px;
+  background:
+    linear-gradient(#ccc, #ccc) top,
+    linear-gradient(#ccc, #ccc) bottom;
+  background-repeat: no-repeat;
+  background-size: 100% 1px; /* thickness */
+  flex-shrink: 0;           /* line text ko compress na kare */
+}
+/* Partners End */
+/* Footer Start */
+#icons{
+    color: #919191; 
+    border: 2px solid rgb(23, 218, 111); 
+    border-radius: 50%; 
+    /* width: 35px;  */
+    /* height: 20px;  */
+    background-color: rgb(23, 218, 111); 
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 25px; 
+    height: 25px;
+    margin-right: 8px;
+    margin-top: 10px;
+}
+.link{
+    color: white;
+    margin: 30px 0 0 30px ;
+    font-size: large;
+    font-weight: bold;
+    transition: 0.0s ;
+    padding: 5px 10px;  
+    display: inline-block; 
+}
+.link:hover{
+    background-color: white;
+    /* border: 2px solid white; */
+    color: #313131;
+    border-radius: 5px 5px 5px 5px;
+   
+}
+/* Footer End */
